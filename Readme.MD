@@ -1,35 +1,40 @@
 # Hi, I'm Tapanapong Wongkaisorn
 
-**Programmer | JavaScript & Python**
+**Data Science Enthusiast | Python & Data Analysis**
 
-I build practical software and continuously improve my development skills.
+I use data and programming to analyze problems, discover insights, and build practical solutions.
 
 ## Tech Stack
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ## Skills
 
-- Programming with **JavaScript** and **Python**
-- Writing clean and maintainable code
-- Building APIs and working with databases
+- Data cleaning and preprocessing with **Python**
+- Exploratory data analysis and visualization
+- Working with **Pandas**, **NumPy**, and **Jupyter Notebook**
+- Writing and querying data with **SQL**
+- Statistical thinking and problem solving
 - Version control with **Git** and **GitHub**
-- Debugging and solving programming problems
 
 ## Currently Learning
 
-- Software design and clean code
-- APIs and database integration
-- Git and GitHub workflows
+- Machine Learning fundamentals
+- Data visualization and storytelling
+- Statistical analysis
+- Building end-to-end data projects
 
 ## Goals
 
-- Build useful and maintainable applications
-- Improve problem-solving skills
-- Create a strong portfolio of real projects
+- Build practical data analysis projects
+- Develop reliable machine learning models
+- Create a strong portfolio of real-world projects
 
 ## Contact
 
